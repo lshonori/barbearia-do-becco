@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia do Becco | Barbearia em Juiz de Fora desde 2019</title>
+  <meta name="description" content="Barbearia do Becco, do barbeiro Igor Almas, no Francisco Bernardino em Juiz de Fora. Corte, barba e combos. 4,9 no Google. Agende pelo WhatsApp." />
+  <meta name="theme-color" content="#0D0D0F" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Barbearia do Becco | Juiz de Fora" />
+  <meta property="og:description" content="Corte e barba no Francisco Bernardino. 4,9 no Google. Agende pelo WhatsApp." />
+  <meta property="og:image" content="/img/ambiente.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Barbearia do Becco",
+    "foundingDate": "2019",
+    "founder": { "@type": "Person", "name": "Igor Almas" },
+    "telephone": "+55 32 99837-8083",
+    "image": "/img/ambiente.webp",
+    "sameAs": ["https://www.instagram.com/barbeariadobeccojf/"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Tomás Gonzaga, 108",
+      "addressLocality": "Juiz de Fora",
+      "addressRegion": "MG",
+      "postalCode": "36081-690",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "27" }
+  }
+  </script>
+</head>
+<body>
+  <!-- Símbolos reutilizáveis: logo redesenhada e bigode -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="bigode-metade" d="M0 16 C6 22,16 28,32 27 C50 26,66 17,76 7 C82 0,85 -10,80 -15 C75 -20,66 -17,67 -11 C68 -6,73 -6,74 -10 C75 -13,77 -10,76 -6 C74 0,70 4,64 7 C52 11,42 6,30 0 C18 -6,6 -4,0 2 Z" />
+      <path id="logo-arco" d="M38 104 A62 62 0 0 1 162 104" />
+    </defs>
+    <symbol id="bigode" viewBox="-88 -22 176 52">
+      <use href="#bigode-metade" />
+      <use href="#bigode-metade" transform="scale(-1,1)" />
+    </symbol>
+    <symbol id="logo" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="97" fill="#0D0D0F" />
+      <circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width="3" />
+      <text class="logo-arco-txt" fill="currentColor"><textPath href="#logo-arco" startOffset="50%" text-anchor="middle">BARBEARIA</textPath></text>
+      <text x="100" y="86" text-anchor="middle" class="logo-desde" fill="currentColor">Desde 2019</text>
+      <use href="#bigode" x="38" y="90" width="124" height="37" fill="currentColor" />
+      <text x="100" y="152" text-anchor="middle" class="logo-becco" fill="currentColor">DO BECCO</text>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#inicio" class="header__marca" aria-label="Barbearia do Becco, início">
+      <svg class="header__logo" aria-hidden="true"><use href="#logo" /></svg>
+      <span class="header__nome">Barbearia do Becco</span>
+    </a>
+    <nav class="header__nav" aria-label="Principal">
+      <a href="#espaco">O espaço</a>
+      <a href="#igor">Quem sou</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visite">Visite</a>
+      <a href="#servicos">Serviços</a>
+    </nav>
+    <a class="btn btn--ouro btn--sm header__cta js-wa" href="#" data-msg="geral">Agendar</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu">
+      <a href="#espaco">O espaço</a>
+      <a href="#igor">Quem sou</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visite">Visite</a>
+      <a href="#servicos">Serviços</a>
+    </nav>
+    <div class="menu__rodape">
+      <a class="btn btn--ouro js-wa" href="#" data-msg="geral"><svg class="ico"><use href="#i-wa" /></svg>Agendar no WhatsApp</a>
+      <a class="menu__ig" href="https://www.instagram.com/barbeariadobeccojf/" target="_blank" rel="noopener">@barbeariadobeccojf</a>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- HERO: a porta do beco -->
+    <section class="hero" id="inicio">
+      <div class="hero__parede">
+        <div class="hero__texto">
+          <h1 class="hero__titulo">
+            <span class="linha"><span>Corte bem</span></span>
+            <span class="linha"><span>feito, sem</span></span>
+            <span class="linha"><span>pressa.</span></span>
+          </h1>
+          <p class="hero__sub">A barbearia do Igor Almas no Francisco Bernardino, em Juiz de Fora. Corte, barba e acabamento na navalha, com atenção a cada detalhe desde 2019.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--ouro js-wa" href="#" data-msg="geral"><svg class="ico"><use href="#i-wa" /></svg>Agendar no WhatsApp</a>
+            <a class="btn btn--linha" href="#servicos">Ver serviços e preços</a>
+          </div>
+          <div class="hero__prova">
+            <a class="google" href="#avaliacoes">
+              <svg class="google__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#EAE5D9" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#EAE5D9" opacity=".8" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z"/><path fill="#EAE5D9" opacity=".6" d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 0 0 0 9.2L6.4 14z"/><path fill="#EAE5D9" opacity=".9" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.4L6.4 10c.8-2.4 3-4.1 5.6-4.1z"/></svg>
+              <span class="google__nota">4,9</span>
+              <span class="estrelas" aria-hidden="true">★★★★★</span>
+              <span class="google__total">27 avaliações no Google</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__porta" aria-hidden="true">
+        <div class="hero__fresta" id="fresta">
+          <div class="hero__arco"><img src="/img/cadeira.webp" alt="" width="858" height="1410" fetchpriority="high" /></div>
+        </div>
+        <svg class="selo" viewBox="0 0 120 120" id="selo">
+          <defs><path id="selo-c" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0" /></defs>
+          <text><textPath href="#selo-c">DESDE 2019 ✦ BARBEARIA DO BECCO ✦ JUIZ DE FORA ✦</textPath></text>
+          <use href="#bigode" x="36" y="50" width="48" height="16" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- FAIXA DE FATOS -->
+    <div class="faixa" aria-label="Diferenciais">
+      <div class="faixa__trilho">
+        <ul class="faixa__lista">
+          <li>4,9 no Google</li><li>Desde 2019</li><li>Corte e barba</li><li>Igor Almas, barbeiro</li><li>Francisco Bernardino, Juiz de Fora</li><li>Agende pelo WhatsApp</li>
+        </ul>
+        <ul class="faixa__lista" aria-hidden="true">
+          <li>4,9 no Google</li><li>Desde 2019</li><li>Corte e barba</li><li>Igor Almas, barbeiro</li><li>Francisco Bernardino, Juiz de Fora</li><li>Agende pelo WhatsApp</li>
+        </ul>
+        <ul class="faixa__lista" aria-hidden="true">
+          <li>4,9 no Google</li><li>Desde 2019</li><li>Corte e barba</li><li>Igor Almas, barbeiro</li><li>Francisco Bernardino, Juiz de Fora</li><li>Agende pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- O ESPAÇO -->
+    <section class="espaco secao secao--cimento" id="espaco">
+      <div class="espaco__cab">
+        <h2 class="titulo">O espaço</h2>
+      </div>
+      <div class="galeria">
+        <figure class="galeria__item galeria__item--a">
+          <button class="galeria__btn" data-src="/img/ambiente.webp">
+            <img src="/img/ambiente.webp" alt="Interior da barbearia com parede de cimento queimado, bancada de madeira escura, espelho iluminado e cadeira preta" loading="lazy" width="858" height="1410" />
+          </button>
+        </figure>
+        <figure class="galeria__item galeria__item--b">
+          <button class="galeria__btn" data-src="/img/cadeira.webp">
+            <img src="/img/cadeira.webp" alt="Detalhe da cadeira preta capitonê com braços de madeira" loading="lazy" width="858" height="1410" />
+          </button>
+        </figure>
+        <figure class="galeria__item galeria__item--c">
+          <button class="galeria__btn" data-src="/img/atendimento.webp">
+            <img src="/img/atendimento.webp" alt="Igor Almas atendendo um cliente sentado na cadeira" loading="lazy" width="858" height="1410" />
+          </button>
+        </figure>
+        <blockquote class="galeria__frase">
+          <svg aria-hidden="true"><use href="#bigode" /></svg>
+          <p>Um ambiente tranquilo e bem cuidado, feito para você relaxar na cadeira e sair do jeito que queria.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- QUEM SOU -->
+    <section class="igor secao" id="igor">
+      <div class="igor__grade">
+        <figure class="igor__foto">
+          <img src="/img/igor.webp" alt="Igor Almas, barbeiro e dono da Barbearia do Becco" loading="lazy" width="1503" height="1527" />
+        </figure>
+        <div class="igor__texto">
+          <h2 class="titulo">Igor Almas</h2>
+          <!-- TEXTO PROVISÓRIO: substitua pela história real do Igor (como começou, onde aprendeu, o que mais gosta de fazer). -->
+          <p>Abri a Barbearia do Becco em 2019 com uma ideia simples: atender com calma, ouvir o que o cliente quer e entregar exatamente isso.</p>
+          <p>Cada atendimento tem o seu tempo, do primeiro passe da máquina ao último acabamento na navalha.</p>
+          <p>Se você não sabe o que quer, a gente conversa antes. Se já sabe, eu faço do seu jeito.</p>
+          <div class="igor__acoes">
+            <a class="btn btn--creme js-wa" href="#" data-msg="geral"><svg class="ico"><use href="#i-wa" /></svg>Agendar com o Igor</a>
+            <a class="link-ig" href="https://www.instagram.com/barbeariadobeccojf/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-ig" /></svg>@barbeariadobeccojf</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="avaliacoes secao secao--cimento" id="avaliacoes">
+      <div class="nota">
+        <div class="nota__numero" id="nota-numero">4,9</div>
+        <div class="nota__info">
+          <div class="estrelas estrelas--g" aria-label="4,9 de 5 estrelas">★★★★★</div>
+          <p>Nota média em 27 avaliações no Google.</p>
+          <div class="nota__acoes">
+            <a class="btn btn--linha" href="#" id="link-avaliacoes" target="_blank" rel="noopener">Ler as avaliações</a>
+            <a class="link-sub" href="#" id="link-avaliar" target="_blank" rel="noopener">Já cortou aqui? Deixe a sua</a>
+          </div>
+        </div>
+      </div>
+      <div class="depoimentos" id="depoimentos" hidden></div>
+    </section>
+
+    <!-- VISITE -->
+    <section class="visite secao" id="visite">
+      <div class="visite__grade">
+        <div class="visite__info">
+          <h2 class="titulo">Visite</h2>
+          <address>
+            <span>R. Tomás Gonzaga, 108</span>
+            <span>Francisco Bernardino, Juiz de Fora - MG</span>
+            <span>36081-690</span>
+          </address>
+          <div class="visite__acoes">
+            <a class="btn btn--ouro" href="#" id="link-rotas" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin" /></svg>Como chegar</a>
+            <a class="btn btn--linha" href="tel:+5532998378083"><svg class="ico"><use href="#i-tel" /></svg>(32) 99837-8083</a>
+          </div>
+
+          <div class="horarios">
+            <div class="horarios__cab">
+              <h3>Horários</h3>
+              <span class="status" id="status"></span>
+            </div>
+            <table id="tabela-horarios"><caption class="sr">Horário de funcionamento</caption><tbody></tbody></table>
+            <p class="horarios__nota">Atendimento só com hora marcada.</p>
+          </div>
+        </div>
+        <div class="mapa" id="mapa" role="region" aria-label="Mapa com a localização da barbearia"></div>
+      </div>
+    </section>
+    <!-- SERVIÇOS -->
+    <section class="servicos secao" id="servicos">
+      <div class="servicos__grade">
+        <div class="servicos__lado">
+          <h2 class="titulo">Serviços</h2>
+          <p class="lead">Escolha um ou mais serviços. A gente monta a mensagem e você só confirma o horário no WhatsApp.</p>
+
+          <aside class="comanda" id="comanda" aria-live="polite">
+            <div class="comanda__topo">
+              <span>Sua comanda</span>
+              <button class="comanda__limpar" id="limpar" type="button" hidden>Limpar</button>
+            </div>
+            <ul class="comanda__itens" id="comanda-itens"></ul>
+            <p class="comanda__vazia" id="comanda-vazia">Nenhum serviço escolhido ainda.</p>
+            <div class="comanda__total">
+              <span id="comanda-tempo">—</span>
+              <strong id="comanda-preco">R$ 0</strong>
+            </div>
+            <a class="btn btn--ouro btn--bloco" id="comanda-enviar" href="#" aria-disabled="true">
+              <svg class="ico"><use href="#i-wa" /></svg>Agendar no WhatsApp
+            </a>
+          </aside>
+        </div>
+
+        <div class="servicos__menu">
+          <div class="abas" role="tablist" aria-label="Categorias de serviço" id="abas">
+            <span class="abas__marca" id="abas-marca" aria-hidden="true"></span>
+          </div>
+          <div class="lista" id="lista" role="tabpanel"></div>
+        </div>
+      </div>
+
+      <!-- Barra da comanda no mobile -->
+      <div class="comanda-mob" id="comanda-mob" hidden>
+        <span id="comanda-mob-resumo"></span>
+        <a class="btn btn--ouro btn--sm" id="comanda-mob-enviar" href="#">Agendar</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <svg class="rodape__logo" aria-hidden="true"><use href="#logo" /></svg>
+    <div class="rodape__links">
+      <a href="https://www.instagram.com/barbeariadobeccojf/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-ig" /></svg>@barbeariadobeccojf</a>
+      <a href="#" class="js-wa" data-msg="geral"><svg class="ico"><use href="#i-wa" /></svg>(32) 99837-8083</a>
+    </div>
+    <p class="rodape__copy">© <span id="ano">2026</span> Barbearia do Becco. Juiz de Fora - MG.</p>
+  </footer>
+
+  <!-- Barra fixa mobile -->
+  <div class="barra-mob" id="barra-mob">
+    <a class="btn btn--ouro js-wa" href="#" data-msg="geral"><svg class="ico"><use href="#i-wa" /></svg>Agendar</a>
+    <a class="btn btn--linha" href="#" id="barra-rotas" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin" /></svg>Rotas</a>
+  </div>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox__fechar" id="lightbox-fechar" aria-label="Fechar">×</button>
+    <img id="lightbox-img" alt="" />
+  </dialog>
+
+  <!-- Ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.6 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
