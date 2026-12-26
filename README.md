@@ -15,5 +15,12 @@ Preços, serviços, horários, avaliações e contato ficam em `src/data.js`.
 
 ## Publicação
 
-Cada push na branch `main` gera o build com Vite e publica no GitHub Pages
-(`.github/workflows/deploy.yml`). O domínio vem de `public/CNAME`.
+Firebase Hosting, site `igor-lucicraft` no projeto `lucicraft-site`
+(https://igor-lucicraft.web.app, domínio igor.lucicraft.com.br).
+
+```bash
+npm run build
+npx firebase-tools deploy --only hosting:igor-lucicraft
+```
+
+DNS na Cloudflare (somente DNS): CNAME `igor` → `igor-lucicraft.web.app`, proxy desligado.

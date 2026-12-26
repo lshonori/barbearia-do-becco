@@ -3,3 +3,4 @@ dist/
 referencias/
 .DS_Store
 *.log
+.firebase/
